@@ -1,0 +1,8 @@
+{
+  "last_report_path": "/home/james/.hermes/logs/curator/20260506-080558",
+  "last_run_at": "2026-05-06T08:05:58.281388+00:00",
+  "last_run_duration_seconds": 161.934531,
+  "last_run_summary": "auto: no changes; llm: ---\n\n## Consolidation Summary\n\n### Clusters Processed: 1 of 1\n\n**Cluster: Chinese Financial Markets Research** (3 skills → 1 umbrella)\n\n| Skill | Action | Rationale |\n|-------|--------|-----------|\n| **chinese-financial-data** | **Patched**…",
+  "paused": false,
+  "run_count": 2
+}

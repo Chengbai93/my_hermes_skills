@@ -1,0 +1,62 @@
+{
+  "chinese-financial-data": {
+    "archived_at": null,
+    "created_at": "2026-04-29T07:30:53.040661+00:00",
+    "last_patched_at": "2026-05-06T08:07:59.018301+00:00",
+    "last_used_at": null,
+    "last_viewed_at": "2026-05-06T08:08:16.889055+00:00",
+    "patch_count": 46,
+    "pinned": false,
+    "state": "active",
+    "use_count": 0,
+    "view_count": 39
+  },
+  "international-sources-access": {
+    "archived_at": null,
+    "created_at": "2026-04-30T03:51:45.929029+00:00",
+    "last_patched_at": "2026-04-30T08:31:04.777199+00:00",
+    "last_used_at": null,
+    "last_viewed_at": "2026-05-06T08:21:30.976705+00:00",
+    "patch_count": 2,
+    "pinned": false,
+    "state": "active",
+    "use_count": 0,
+    "view_count": 5
+  },
+  "six-dimension-stock-screening": {
+    "archived_at": null,
+    "created_at": "2026-04-30T08:42:17.151324+00:00",
+    "last_patched_at": "2026-05-06T07:55:19.595765+00:00",
+    "last_used_at": null,
+    "last_viewed_at": "2026-05-06T08:06:11.658049+00:00",
+    "patch_count": 8,
+    "pinned": false,
+    "state": "active",
+    "use_count": 0,
+    "view_count": 11
+  },
+  "us-stock-ipo-scanner": {
+    "archived_at": null,
+    "created_at": "2026-05-06T08:41:17.891322+00:00",
+    "last_patched_at": "2026-05-06T08:50:04.157192+00:00",
+    "last_used_at": null,
+    "last_viewed_at": "2026-05-06T08:50:06.064930+00:00",
+    "patch_count": 2,
+    "pinned": false,
+    "state": "active",
+    "use_count": 0,
+    "view_count": 3
+  },
+  "weather-forecast": {
+    "archived_at": null,
+    "created_at": "2026-04-29T15:20:39.542706+00:00",
+    "last_patched_at": "2026-04-29T15:20:43.055286+00:00",
+    "last_used_at": null,
+    "last_viewed_at": "2026-05-06T08:06:11.681841+00:00",
+    "patch_count": 2,
+    "pinned": false,
+    "state": "active",
+    "use_count": 0,
+    "view_count": 1
+  }
+}
